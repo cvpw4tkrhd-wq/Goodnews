@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-27T23:27:52Z",
+ "updated": "2026-11-28T14:13:09Z",
  "items": [
+  {
+   "id": "0cf300e6e20e",
+   "title": "Traffic deaths hit historic low — and more good news from this week: November 28, 2026",
+   "summary": "Your weekly roundup of the best good news worth celebrating...",
+   "excerpt": "Your weekly roundup of the best good news worth celebrating...",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b093606fc58a170c2a2a2a7_Good-News-This-Week-November-28-2026.jpg",
+   "source": "Good Good Good",
+   "lang": "en",
+   "cat": "ovrigt",
+   "date": "2026-11-28T13:00:00Z"
+  },
+  {
+   "id": "73984a0c8c9d",
+   "title": "Best of November: 8 Good News of the month",
+   "summary": "Looking back at the month of November we curated the 8 best news for you! Enjoy reading about a historic genocide ruling in The Hague, a wave of trailblazing women in US politics and solar power overtaking nuclear worldwide.",
+   "excerpt": "Looking back at the month of November we curated the 8 best news for you! Enjoy reading about a historic genocide ruling in The Hague, a wave of trailblazing women in US politics and solar power overtaking nuclear worldwide.",
+   "url": "https://goodnews.eu/en/good-news/best-of-november-8-good-news-of-the-month/",
+   "image": "",
+   "source": "Good News EU",
+   "lang": "en",
+   "cat": "klimat",
+   "date": "2026-11-28T10:00:45Z"
+  },
   {
    "id": "d6f9d625c8c6",
    "title": "Making Peace With a Himalayan ‘Ghost’",
@@ -518,30 +542,6 @@
    "date": "2026-11-23T08:00:33Z"
   },
   {
-   "id": "ff3a5a6049e3",
-   "title": "Bored of your holiday decorations? 6 ways to make old holiday decorations feel new",
-   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM There’s a particular feeling that comes with lifting the lid off the holiday storage bin. The tangle of lights, the ornament with the chipped corner, the little ceramic village you’ve set up on the same…",
-   "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM There’s a particular feeling that comes with lifting the lid off the holiday storage bin. The tangle of lights, the ornament with the chipped corner, the little ceramic village you’ve set up on the same shelf for as long as you can remember. It’s comforting, and there’s a reason … The post Bored of your holiday decorations? 6 ways to make old holiday decorations feel new first appeared on The Optimist Daily: Making Solutions the News .",
-   "url": "https://www.optimistdaily.com/2026/11/bored-of-your-holiday-decorations-6-ways-to-make-old-holiday-decorations-feel-new/",
-   "image": "https://www.optimistdaily.com/wp-content/uploads/close-decorated-christmas-tree-decorations-Depositphotos_527978660_S.jpg",
-   "source": "The Optimist Daily",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-11-23T00:00:19Z"
-  },
-  {
-   "id": "4d7c9adb8c41",
-   "title": "Automatic abortion pardons clear women’s records in England and Wales",
-   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Women in England and Wales who were arrested, cautioned or convicted for ending their own pregnancies no longer carry those records. Automatic abortion pardons took effect on November 16, and police and…",
-   "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM Women in England and Wales who were arrested, cautioned or convicted for ending their own pregnancies no longer carry those records. Automatic abortion pardons took effect on November 16, and police and courts must now delete the details of past convictions, cautions, arrests and investigations wherever they can. The … The post Automatic abortion pardons clear women’s records in England and Wales first appeared on The Optimist Daily: Making Solutions the News .",
-   "url": "https://www.optimistdaily.com/2026/11/automatic-abortion-pardons-clear-womens-records-in-england-and-wales/",
-   "image": "https://www.optimistdaily.com/wp-content/uploads/royal-courts-justice-london-london-Depositphotos_507492434_S.jpg",
-   "source": "The Optimist Daily",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-11-23T00:00:10Z"
-  },
-  {
    "id": "cbe4ce6a8f79",
    "title": "House Ethics changes how it handles sexual misconduct allegations, with more transparency and speed",
    "summary": "The changes include codifying the committee’s policy of publicly disclosing when members have been found to have engaged in sexual harassment or sexual misconduct.",
@@ -564,18 +564,6 @@
    "lang": "en",
    "cat": "ovrigt",
    "date": "2026-11-21T20:54:00Z"
-  },
-  {
-   "id": "6a9ae9b52107",
-   "title": "PFAS levels decline in waterways — and more good news from this week: November 21, 2026",
-   "summary": "Your weekly roundup of the best good news worth celebrating...",
-   "excerpt": "Your weekly roundup of the best good news worth celebrating...",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-21-2026",
-   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b005b9ac86c79842b548fd7_Good-News-This-Week-November-21-2026.jpg",
-   "source": "Good Good Good",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-11-21T13:00:00Z"
   },
   {
    "id": "d96a5fc8522f",
@@ -772,7 +760,7 @@
    "site": "https://www.optimistdaily.com/",
    "lang": "en",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": ""
   },
   {
@@ -788,7 +776,7 @@
    "site": "https://goodnews.eu/en/",
    "lang": "en",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
