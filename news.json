@@ -1,18 +1,6 @@
 {
- "updated": "2026-11-29T14:15:47Z",
+ "updated": "2026-11-29T22:09:58Z",
  "items": [
-  {
-   "id": "9046a127aea1",
-   "title": "Good News Monday",
-   "summary": "Kick-starting the week with an eclectic global collection of upbeat news nuggets.",
-   "excerpt": "Kick-starting the week with an eclectic global collection of upbeat news nuggets.",
-   "url": "https://www.onlygoodnewsdaily.com/post/good-news-only-30-nov-2026",
-   "image": "https://static.wixstatic.com/media/a06f21_597e8a93e5294dda921ecf8538300245~mv2.webp/v1/fit/w_650,h_433,al_c,q_80/file.png",
-   "source": "Only Good News Daily",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-11-29T14:15:24Z"
-  },
   {
    "id": "0cf300e6e20e",
    "title": "Traffic deaths hit historic low — and more good news from this week: November 28, 2026",
@@ -350,6 +338,18 @@
    "date": "2026-11-25T06:15:02Z"
   },
   {
+   "id": "b21ee829ab1f",
+   "title": "Motivational Quotes From Pixar Movies",
+   "summary": "Compilation of quotes to give you a kick-start.",
+   "excerpt": "Compilation of quotes to give you a kick-start.",
+   "url": "https://www.onlygoodnewsdaily.com/post/pixar-motivational-quotes-from-pixar-movies",
+   "image": "",
+   "source": "Only Good News Daily",
+   "lang": "en",
+   "cat": "ovrigt",
+   "date": "2026-11-25T06:00:08Z"
+  },
+  {
    "id": "ed45800a3c35",
    "title": "Miki Kawamura: a 19-year-old’s peace network brings ice cream to a Nobel summit",
    "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM This article is part of The Optimist Daily’s Local Changemakers 2026 series, spotlighting changemakers 30 and under. What does peace taste like? At the 20th World Summit of Nobel Peace Laureates, held…",
@@ -396,30 +396,6 @@
    "lang": "en",
    "cat": "ovrigt",
    "date": "2026-11-24T20:43:00Z"
-  },
-  {
-   "id": "bf27f4f07cad",
-   "title": "Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes",
-   "summary": "A major success in population-scale control of mosquito-borne viruses comes now from Brazil, where schoolchildren are enjoying a 68% lower risk of such diseases. The trial tested the largely-proven method of releasing mosquitoes infected…",
-   "excerpt": "A major success in population-scale control of mosquito-borne viruses comes now from Brazil, where schoolchildren are enjoying a 68% lower risk of such diseases. The trial tested the largely-proven method of releasing mosquitoes infected with Wolbachia bacteria, which inhibits the insect’s ability to spread viruses like dengue, Zika, and chikungunya. Trialed over 4 years in …",
-   "url": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
-   "image": "",
-   "source": "Good News Network",
-   "lang": "en",
-   "cat": "halsa",
-   "date": "2026-11-24T20:29:57Z"
-  },
-  {
-   "id": "598bf6124f92",
-   "title": "Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK)",
-   "summary": "A Canadian man is writing a coda into the lives of scrapped musical instruments by using them to offer a free lunch to his feathered neighbors. A nibble of corn or seed comes with no strings attached at the Frets and Feathers Cafe, run by…",
-   "excerpt": "A Canadian man is writing a coda into the lives of scrapped musical instruments by using them to offer a free lunch to his feathered neighbors. A nibble of corn or seed comes with no strings attached at the Frets and Feathers Cafe, run by retired teacher Rob Burke from Prince Edward Island. The former …",
-   "url": "https://www.goodnewsnetwork.org/retired-teacher-turns-retired-musical-instruments-into-bird-feeders-look/",
-   "image": "",
-   "source": "Good News Network",
-   "lang": "en",
-   "cat": "djur",
-   "date": "2026-11-24T16:30:36Z"
   },
   {
    "id": "58bcb5b9d451",
@@ -620,7 +596,7 @@
    "site": "https://www.goodnewsnetwork.org/",
    "lang": "en",
    "ok": true,
-   "count": 9,
+   "count": 7,
    "error": ""
   },
   {
