@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-17T19:44:51Z",
+ "updated": "2026-12-17T23:38:09Z",
  "items": [
+  {
+   "id": "43150b00380e",
+   "title": "New study finds that nearly 84 million Americans volunteered last year — a 24-year high",
+   "summary": "Volunteering rates are at a record high. Points of Light CEO Jennifer Sirangelo told Good Good Good that they want to double them.",
+   "excerpt": "Volunteering rates are at a record high. Points of Light CEO Jennifer Sirangelo told Good Good Good that they want to double them.",
+   "url": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b24454fc7387764a4a4d0cd_6b24454e094abd9f5b332782_new-study-points-of-light-volunteering-rates-featured-2.webp",
+   "source": "Good Good Good",
+   "lang": "en",
+   "cat": "vetenskap",
+   "date": "2026-12-17T20:28:00Z"
+  },
   {
    "id": "5195ddfb47e0",
    "title": "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
@@ -566,18 +578,6 @@
    "date": "2026-12-11T08:00:28Z"
   },
   {
-   "id": "962562b3d9a3",
-   "title": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
-   "summary": "In the city of Marília, Brazil, tiny pup Pituco went on to inspire a comic book, a city park, and 15,000 bumper stickers.",
-   "excerpt": "In the city of Marília, Brazil, tiny pup Pituco went on to inspire a comic book, a city park, and 15,000 bumper stickers.",
-   "url": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
-   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1b21b88ad80a4a4a4646d8_6b1b21b7412720d259745e72_brazil-i-brake-for-animals-campaign-featured.webp",
-   "source": "Good Good Good",
-   "lang": "en",
-   "cat": "djur",
-   "date": "2026-12-10T22:13:00Z"
-  },
-  {
    "id": "11d6693b1a40",
    "title": "Montana’s Speedy New Path to In-Demand Jobs",
    "summary": "This story was produced by The Hechinger Report, a nonprofit, nonpartisan news outlet focused on education. Shayna McCann felt trapped. The 35-year-old former stay-at-home mom was newly divorced and working a low-paying job in health care…",
@@ -636,18 +636,6 @@
    "lang": "en",
    "cat": "ovrigt",
    "date": "2026-12-04T08:00:11Z"
-  },
-  {
-   "id": "6cbebd281fad",
-   "title": "Morden i Italien har minskat med 83 procent sedan 1991",
-   "summary": "Från 1 916 mord år 1991 till 327 år 2024. På drygt tre årtionden har Italien genomgått en stor förändring och hör nu till länderna med lägst mordtal i EU. Även i regioner som länge präglats av maffiavåld har det dödliga våldet minskat…",
-   "excerpt": "Från 1 916 mord år 1991 till 327 år 2024. På drygt tre årtionden har Italien genomgått en stor förändring och hör nu till länderna med lägst mordtal i EU. Även i regioner som länge präglats av maffiavåld har det dödliga våldet minskat kraftigt.",
-   "url": "https://www.goodnewsmagazine.se/post/morden-i-italien-har-minskat-med-83-procent-sedan-1991",
-   "image": "https://static.wixstatic.com/media/dc845e_a285191d13534b2a8186d22c763d9d5c~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-   "source": "Good News Magazine",
-   "lang": "sv",
-   "cat": "ovrigt",
-   "date": "2026-11-17T20:46:49Z"
   }
  ],
  "sources": [
@@ -672,7 +660,7 @@
    "site": "https://www.goodnewsmagazine.se/",
    "lang": "sv",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
