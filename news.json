@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T15:58:32Z",
+ "updated": "2026-12-17T01:25:18Z",
  "items": [
+  {
+   "id": "d0e734173b89",
+   "title": "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres",
+   "summary": "A baby kangaroo broke out of a horse stable in Quebec earlier this summer. Now he’s got a new lease on life.",
+   "excerpt": "A baby kangaroo broke out of a horse stable in Quebec earlier this summer. Now he’s got a new lease on life.",
+   "url": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b22dc731df8c2447623c2bb_6b22dc72ec1ae1d9b8f0bde8_runaway-kangaroo-canada-texas-pierre-featured.webp",
+   "source": "Good Good Good",
+   "lang": "en",
+   "cat": "djur",
+   "date": "2026-12-16T18:48:00Z"
+  },
+  {
+   "id": "a5456fee3175",
+   "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+   "summary": "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada. 9 people were ultimately treated for minor injuries, having just been led out of the tunnel moments before it was…",
+   "excerpt": "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada. 9 people were ultimately treated for minor injuries, having just been led out of the tunnel moments before it was completely consumed in a fireball from end to end. CBS News reporting on the story …",
+   "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+   "image": "",
+   "source": "Good News Network",
+   "lang": "en",
+   "cat": "ovrigt",
+   "date": "2026-12-16T16:44:29Z"
+  },
+  {
+   "id": "da30b620bc7b",
+   "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
+   "summary": "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries and meals for neighbors. Feeding America, the…",
+   "excerpt": "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries and meals for neighbors. Feeding America, the nation’s largest network of hunger-relief groups, announced the gift on Tuesday, Dec. 15. The $1 billion in …",
+   "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+   "image": "",
+   "source": "Good News Network",
+   "lang": "en",
+   "cat": "manniskor",
+   "date": "2026-12-16T16:05:41Z"
+  },
   {
    "id": "5419e967a79f",
    "title": "France forces Meta to open up on advertising, new habitats for the jaguar, Austria protects 16,400 hectares for biodiversity",
@@ -338,30 +374,6 @@
    "date": "2026-12-14T16:30:04Z"
   },
   {
-   "id": "921892b68d6f",
-   "title": "One of GTA6’s Biggest Fans is 82 and She Lives in a French Retirement Home",
-   "summary": "8 months ago, retirement home resident Jacqueline Bogais lost her husband. Now, her days are comforted by an unexpected input—the video game sensation sweeping the globe. Sitting in her gaming chair at the home in the east of Paris, Bogais…",
-   "excerpt": "8 months ago, retirement home resident Jacqueline Bogais lost her husband. Now, her days are comforted by an unexpected input—the video game sensation sweeping the globe. Sitting in her gaming chair at the home in the east of Paris, Bogais is “completely drawn in” to nothing less than Grand Theft Auto VI. This long-awaited installment …",
-   "url": "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/",
-   "image": "",
-   "source": "Good News Network",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-12-14T14:26:34Z"
-  },
-  {
-   "id": "e5b5fc88cfa2",
-   "title": "Koalas Flourish in Brisbane Park Again, After Given ‘A Safe Habitat with a Few Boys Around’",
-   "summary": "News reports called a University of Queensland program that has expanded koala populations in a Brisbane nature reserve “stunningly simple.” “If you give them a safe habitat with a few boys around, you don’t have to do much more,” said the…",
-   "excerpt": "News reports called a University of Queensland program that has expanded koala populations in a Brisbane nature reserve “stunningly simple.” “If you give them a safe habitat with a few boys around, you don’t have to do much more,” said the program’s organizer. Indeed, from the 5 female koalas introduced into the reserve after preparations …",
-   "url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/",
-   "image": "",
-   "source": "Good News Network",
-   "lang": "en",
-   "cat": "klimat",
-   "date": "2026-12-14T13:40:55Z"
-  },
-  {
    "id": "f44616919933",
    "title": "Clean water initiatives have saved 3.8 million lives, according to WHO, Paris bids farewell to paper Metro tickets",
    "summary": "In South Africa, a long-lost crab species has resurfaced, while Benin is proving itself to be a true trailblazer in global species conservation. Both stories powerfully demonstrate just how effective local environmental protection can be.",
@@ -696,7 +708,7 @@
    "site": "https://www.goodgoodgood.co/",
    "lang": "en",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": ""
   },
   {
