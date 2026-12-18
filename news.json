@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T19:45:28Z",
+ "updated": "2026-12-18T23:42:36Z",
  "items": [
+  {
+   "id": "3d4c067383f2",
+   "title": "After family estrangement, there is profound joy in ‘chosen family’",
+   "summary": "In a guest essay, children’s rights activist Val Weisler describes the joy that can come with rebuilding a family among friends.",
+   "excerpt": "In a guest essay, children’s rights activist Val Weisler describes the joy that can come with rebuilding a family among friends.",
+   "url": "https://www.goodgoodgood.co/articles/estrangement-chosen-family-guest-essay",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b25a40efcf77194c03471c0_6b25a40da07c2db594f5034c_estrangement-chosen-family-guest-essay-featured.webp",
+   "source": "Good Good Good",
+   "lang": "en",
+   "cat": "ovrigt",
+   "date": "2026-12-18T21:26:00Z"
+  },
+  {
+   "id": "a8bf940ecc35",
+   "title": "Shelter dog outlives cancer prognosis by 7 years: ‘Proof that a diagnosis doesn’t define a pet’s future’",
+   "summary": "Gibson arrived at a shelter in Los Angeles with just three months left to live. After defying the odds, he’s still looking for a forever family.",
+   "excerpt": "Gibson arrived at a shelter in Los Angeles with just three months left to live. After defying the odds, he’s still looking for a forever family.",
+   "url": "https://www.goodgoodgood.co/articles/shelter-dog-gibson-best-friends-animal-society",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b259c6da4da14ba77d92042_6b259c6c734242a50ac4215b_shelter-dog-gibson-best-friends-animal-society-featured-2.webp",
+   "source": "Good Good Good",
+   "lang": "en",
+   "cat": "djur",
+   "date": "2026-12-18T20:51:00Z"
+  },
   {
    "id": "af3c51d9a95a",
    "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
@@ -578,18 +602,6 @@
    "date": "2026-12-12T08:00:00Z"
   },
   {
-   "id": "05718f9d0ef4",
-   "title": "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
-   "summary": "Someone left a pep talk. Someone else left a pizza order. Ben Howdle’s new app is full of surprises and kindness.",
-   "excerpt": "Someone left a pep talk. Someone else left a pizza order. Ben Howdle’s new app is full of surprises and kindness.",
-   "url": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
-   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1c729d0a7ad7e8d439c1a7_6b1c729cc49d7c76f0520609_after-the-beep-anonymous-voice-mail-kindness-featured.webp",
-   "source": "Good Good Good",
-   "lang": "en",
-   "cat": "manniskor",
-   "date": "2026-12-11T22:04:00Z"
-  },
-  {
    "id": "de47c37bea86",
    "title": "European Commission seeks to ban chick culling and caged farming, Music to ease anxiety during dental procedures",
    "summary": "The first snow has fallen, a warm mug is steaming, and we’ve packed plenty of optimism for you!",
@@ -708,7 +720,7 @@
    "site": "https://www.goodgoodgood.co/",
    "lang": "en",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": ""
   },
   {
