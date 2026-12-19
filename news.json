@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-19T10:46:39Z",
+ "updated": "2026-12-19T19:07:22Z",
  "items": [
+  {
+   "id": "60193d089c39",
+   "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
+   "summary": "Your weekly roundup of the best good news worth celebrating...",
+   "excerpt": "Your weekly roundup of the best good news worth celebrating...",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2537fcff7c82ac029a981a_Good-News-This-Week-December-19-2026.jpg",
+   "source": "Good Good Good",
+   "lang": "en",
+   "cat": "ovrigt",
+   "date": "2026-12-19T13:00:00Z"
+  },
   {
    "id": "3d4c067383f2",
    "title": "After family estrangement, there is profound joy in ‘chosen family’",
@@ -602,18 +614,6 @@
    "date": "2026-12-10T15:53:44Z"
   },
   {
-   "id": "e55dd4deaa4c",
-   "title": "Underwater forest discovered off Brazil´s coast, NASA publishes new pictures of universe, Antarctic ozone layer shows recovery",
-   "summary": "6 Good News to brighten up your day",
-   "excerpt": "6 Good News to brighten up your day",
-   "url": "https://goodnews.eu/en/good-news/underwater-forest-discovered-off-brazils-coast-nasa-publishes-new-pictures-of-universe-antarctic-ozone-layer-shows-recovery/",
-   "image": "",
-   "source": "Good News EU",
-   "lang": "en",
-   "cat": "klimat",
-   "date": "2026-12-09T15:13:31Z"
-  },
-  {
    "id": "13f2ecc27cd6",
    "title": "What We’re Reading: Can We End Factory Farming?",
    "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Free range If most Americans already find…",
@@ -684,7 +684,7 @@
    "site": "https://www.goodgoodgood.co/",
    "lang": "en",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": ""
   },
   {
@@ -716,7 +716,7 @@
    "site": "https://goodnews.eu/en/",
    "lang": "en",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": ""
   },
   {
