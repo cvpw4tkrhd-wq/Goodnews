@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:40:32Z",
+ "updated": "2026-12-27T11:48:25Z",
  "items": [
   {
    "id": "29ee222b8b8b",
@@ -350,78 +350,6 @@
    "date": "2026-12-22T15:48:34Z"
   },
   {
-   "id": "1fa75a51dd84",
-   "title": "Upbeat News Tuesday",
-   "summary": "Today's smorgasbord of tasty positive news stories from around the world.",
-   "excerpt": "Today's smorgasbord of tasty positive news stories from around the world.",
-   "url": "https://www.onlygoodnewsdaily.com/post/upbeat-news-stories-22-dec-2026",
-   "image": "https://static.wixstatic.com/media/a06f21_b84fae38b1644df48d4cf051e92306e9~mv2.jpg/v1/fit/w_1000,h_875,al_c,q_80/file.png",
-   "source": "Only Good News Daily",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-12-22T06:45:02Z"
-  },
-  {
-   "id": "52157fa55a4a",
-   "title": "Dingo Mom Flags Down Driver to Help Rescue Her Pup, Buried Alive",
-   "summary": "Dingoes have a long history in Australia’s Outback, living alongside First Nations peoples.",
-   "excerpt": "Dingoes have a long history in Australia’s Outback, living alongside First Nations peoples.",
-   "url": "https://www.onlygoodnewsdaily.com/post/dingo-mom-flags-down-driver-to-help-rescue-her-pup-buried-alive",
-   "image": "https://static.wixstatic.com/media/a06f21_f05665c2e9ed40b7a5ad0281fd069060~mv2.jpg/v1/fit/w_1000,h_750,al_c,q_80/file.png",
-   "source": "Only Good News Daily",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-12-22T06:30:02Z"
-  },
-  {
-   "id": "399ad2b9f3bd",
-   "title": "Former Coal Plants Speed Up The Clean Energy Transition",
-   "summary": "The UK leads Europe in repurposing retired coal plants to facilitate the clean energy transition.",
-   "excerpt": "The UK leads Europe in repurposing retired coal plants to facilitate the clean energy transition.",
-   "url": "https://www.onlygoodnewsdaily.com/post/former-coal-plants-speed-up-clean-energy-transition",
-   "image": "https://static.wixstatic.com/media/a06f21_9e47dc2f41a54059a50be0f85d1e11c5~mv2.jpg/v1/fit/w_549,h_375,al_c,q_80/file.png",
-   "source": "Only Good News Daily",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-12-22T06:15:03Z"
-  },
-  {
-   "id": "62befbfb1763",
-   "title": "Meet Australia's Surfing Duck",
-   "summary": "The famous resident at Rainbow Bay Beach on the Gold Coast.",
-   "excerpt": "The famous resident at Rainbow Bay Beach on the Gold Coast.",
-   "url": "https://www.onlygoodnewsdaily.com/post/meet-australia-s-surfing-duck",
-   "image": "",
-   "source": "Only Good News Daily",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-12-22T06:00:06Z"
-  },
-  {
-   "id": "5851ab18966c",
-   "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
-   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Sleep-deprived adults who napped or exercised after 30 hours awake scored about 22 percent higher on a memory test than those who rested without sleeping, according to a PNAS study of 54 healthy young…",
-   "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM Sleep-deprived adults who napped or exercised after 30 hours awake scored about 22 percent higher on a memory test than those who rested without sleeping, according to a PNAS study of 54 healthy young adults. Both groups, of course, were still tired. “Their brains were working better despite how … The post The science of surviving holiday sleep loss, from 10-minute naps to brisk walks first appeared on The Optimist Daily: Making Solutions the News .",
-   "url": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
-   "image": "https://www.optimistdaily.com/wp-content/uploads/woman-brown-relaxing-winter-sitting-Depositphotos_851466940_S.jpg",
-   "source": "The Optimist Daily",
-   "lang": "en",
-   "cat": "halsa",
-   "date": "2026-12-22T00:00:33Z"
-  },
-  {
-   "id": "02522d6b4e51",
-   "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
-   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from…",
-   "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from Canadian retailers and food companies worth 26 million Canadian dollars (about $18 million) if the … The post This food packaging breaks down like an orange peel, and it’s made from seaweed first appeared on The Optimist Daily: Making Solutions the News .",
-   "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
-   "image": "https://www.optimistdaily.com/wp-content/uploads/underwater-california-kelp-forest-Depositphotos_60152311_S.jpg",
-   "source": "The Optimist Daily",
-   "lang": "en",
-   "cat": "ovrigt",
-   "date": "2026-12-22T00:00:31Z"
-  },
-  {
    "id": "a173b3fa81b6",
    "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
    "summary": "In 2022, New Yorkers shared a meal on a city street. Now 30 cities have hosted their own ‘longest table.’",
@@ -592,7 +520,7 @@
    "site": "https://www.optimistdaily.com/",
    "lang": "en",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": ""
   },
   {
@@ -600,7 +528,7 @@
    "site": "https://www.onlygoodnewsdaily.com/",
    "lang": "en",
    "ok": true,
-   "count": 12,
+   "count": 8,
    "error": ""
   },
   {
