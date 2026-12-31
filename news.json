@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T13:06:58Z",
+ "updated": "2026-12-31T21:23:57Z",
  "items": [
+  {
+   "id": "df34e7341832",
+   "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+   "summary": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of its approximately 9,500 plant species are found nowhere else on…",
+   "excerpt": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of its approximately 9,500 plant species are found nowhere else on Earth. Scientists call it a “Floral Kingdom,” a place where every year millions of wildflowers carpet coastal grasslands …",
+   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "image": "",
+   "source": "Good News Network",
+   "lang": "en",
+   "cat": "djur",
+   "date": "2026-12-31T16:30:19Z"
+  },
+  {
+   "id": "af41357ec6b5",
+   "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+   "summary": "Since 1901, tree species from around the world have become markedly more efficient at performing photosynthesis, the process by which carbon dioxide is taken in through a plant’s leaves. By measuring over 100 years of tree-ring data across…",
+   "excerpt": "Since 1901, tree species from around the world have become markedly more efficient at performing photosynthesis, the process by which carbon dioxide is taken in through a plant’s leaves. By measuring over 100 years of tree-ring data across 144 tree species from 500 different forests around the world, an international team of researchers has determined …",
+   "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+   "image": "",
+   "source": "Good News Network",
+   "lang": "en",
+   "cat": "djur",
+   "date": "2026-12-31T14:00:15Z"
+  },
   {
    "id": "162d91da8f97",
    "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home",
@@ -398,18 +422,6 @@
    "date": "2026-12-29T14:00:45Z"
   },
   {
-   "id": "b3b4a5af0d84",
-   "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-   "summary": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a ferry they were stationed on which went down after nightfall. Encountering technical…",
-   "excerpt": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a ferry they were stationed on which went down after nightfall. Encountering technical problems just after midnight, the MV Trisha Kerstin 3 suddenly tilted to one side in the wind, and began to take on …",
-   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-   "image": "",
-   "source": "Good News Network",
-   "lang": "en",
-   "cat": "djur",
-   "date": "2026-12-29T12:30:13Z"
-  },
-  {
    "id": "c78828f0b9ef",
    "title": "Good News Tuesday",
    "summary": "Today's global collection of tasty bite-sized chunks of upbeat news.",
@@ -458,18 +470,6 @@
    "date": "2026-12-28T22:03:00Z"
   },
   {
-   "id": "84d714975c45",
-   "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
-   "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of…",
-   "excerpt": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it …",
-   "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
-   "image": "",
-   "source": "Good News Network",
-   "lang": "en",
-   "cat": "halsa",
-   "date": "2026-12-28T20:30:32Z"
-  },
-  {
    "id": "1664432ce608",
    "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
    "summary": "From the planet to animals, and neighbors doing good — these were your favorite good news stories from 2026.",
@@ -504,18 +504,6 @@
    "lang": "en",
    "cat": "ovrigt",
    "date": "2026-12-23T08:00:25Z"
-  },
-  {
-   "id": "7266489e17c7",
-   "title": "Portugal generates over 75 percent of its electricity from renewable sources, an app to help manage migraines",
-   "summary": "The final edition of Good News for this year is drawing to a close! Before we head off for the holiday break, we’ve put together one last, jam-packed collection of uplifting stories for you today.",
-   "excerpt": "The final edition of Good News for this year is drawing to a close! Before we head off for the holiday break, we’ve put together one last, jam-packed collection of uplifting stories for you today.",
-   "url": "https://goodnews.eu/en/good-news/portugal-generates-over-75-percent-of-its-electricity-from-renewable-sources-an-app-to-help-manage-migraines/",
-   "image": "",
-   "source": "Good News EU",
-   "lang": "en",
-   "cat": "klimat",
-   "date": "2026-12-21T15:19:09Z"
   },
   {
    "id": "0ef6a5dde3b3",
@@ -632,7 +620,7 @@
    "site": "https://goodnews.eu/en/",
    "lang": "en",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": ""
   },
   {
